@@ -5,8 +5,6 @@ import Image from "@/common/Image";
 import Link from "next/link";
 import loginAnatomy from "./images/login_anatomy.png";
 import loginPage from "./images/login_page.png";
-import Example from "@/common/example/Example";
-import loginExample from "./examples/login";
 
 const sections = [
   {
@@ -360,7 +358,6 @@ const sections = [
           The login pattern is built by combining existing Halstack components to create a consistent authentication
           experience.
         </DxcParagraph>
-        <Example example={loginExample} />
         <DxcParagraph>The following components may be used:</DxcParagraph>
         <DxcTable>
           <thead>
@@ -548,6 +545,24 @@ const sections = [
           </DxcBulletedList.Item>
         </DxcBulletedList>
       </>
+    ),
+  },
+  {
+    title: "Example",
+    content: (
+      <iframe
+        src="https://codesandbox.io/embed/login-pattern-gdhvh2?view=split&hidenavigation=1&editorsize=0&fontsize=12"
+        style={{
+          width: "100%",
+          aspectRatio: "16/9",
+          border: "0",
+          borderRadius: "4px",
+          overflow: "hidden",
+          zoom: 0.5,
+        }}
+        title="Login pattern"
+        sandbox="allow-forms allow-modals allow-popups allow-presentation allow-same-origin allow-scripts"
+      />
     ),
   },
 ];
