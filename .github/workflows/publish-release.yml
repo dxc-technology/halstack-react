@@ -21,7 +21,7 @@ jobs:
 
       - name: Build library and website
         env:
-          NEXT_PUBLIC_SITE_VERSION: ${{ github.event.release.tag_name }}
+          NEXT_PUBLIC_SITE_VERSION: "18.0.0"
         run: npm run build
 
       - name: Test library
@@ -41,7 +41,7 @@ jobs:
           SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
           SFTP_HOST: ${{ secrets.SFTP_HOST }}
           SFTP_USER: ${{ secrets.SFTP_USER }}
-          TAG_NAME: ${{ github.event.release.tag_name }}
+          TAG_NAME: "18.0.0"
         run: |
           MAJOR_VERSION="${TAG_NAME%%.*}"
           echo "Target folder: halstack/$MAJOR_VERSION/"
