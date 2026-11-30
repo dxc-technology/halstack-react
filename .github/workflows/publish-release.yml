@@ -1,8 +1,6 @@
 name: Publish Release
 
-on:
-  release:
-    types: [published]
+on: pull_request
 
 jobs:
   build:
@@ -22,19 +20,21 @@ jobs:
         run: npm install
 
       - name: Build library and website
+        env:
+          NEXT_PUBLIC_SITE_VERSION: ${{ github.event.release.tag_name }}
         run: npm run build
 
       - name: Test library
         run: npm run test
 
-      - name: Publish RELEASE to npm
-        run: |
-          sed -i "s#\"version\": \".*\"#\"version\": \"${TAG_NAME}\"#" ./packages/lib/package.json
-          cd packages/lib
-          npm publish --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NODE_AUTH_TOKEN }}
-          TAG_NAME: ${{ github.event.release.tag_name }}
+      # - name: Publish RELEASE to npm
+      #   run: |
+      #     sed -i "s#\"version\": \".*\"#\"version\": \"${TAG_NAME}\"#" ./packages/lib/package.json
+      #     cd packages/lib
+      #     npm publish --access public
+      #   env:
+      #     NODE_AUTH_TOKEN: ${{ secrets.NODE_AUTH_TOKEN }}
+      #     TAG_NAME: ${{ github.event.release.tag_name }}
 
       - name: Deploy via SFTP
         env:
