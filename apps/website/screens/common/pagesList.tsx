@@ -70,7 +70,7 @@ const migrationLinks: LinksSectionDetails[] = [{ label: "v16", links: v16Links, 
 const patternsLinks: LinkDetails[] = [
   { label: "Error", path: "/patterns/error", icon: "error" },
   { label: "Login", path: "/patterns/login", icon: "login" },
-  { label: "Modals", path: "/patterns/modals", icon: "modal" },
+  { label: "Modals", path: "/patterns/modals", icon: "feedback" },
 ];
 
 const componentsLinks = componentsList as (LinkDetails | LinksSectionDetails)[];

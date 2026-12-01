@@ -5,6 +5,7 @@ import Image from "@/common/Image";
 import Link from "next/link";
 import loginAnatomy from "./images/login_anatomy.png";
 import loginPage from "./images/login_page.png";
+import PageHeading from "@/common/PageHeading";
 
 const sections = [
   {
@@ -569,6 +570,11 @@ const sections = [
 
 const LoginPatternPage = () => (
   <DxcFlex direction="column" gap="4rem">
+    <PageHeading>
+      <DxcFlex direction="column" gap="var(--spacing-gap-xl)">
+        <DxcHeading level={1} text="Login pattern" />
+      </DxcFlex>
+    </PageHeading>
     <QuickNavContainer sections={sections} startHeadingLevel={2} />
     <DocFooter githubLink="https://github.com/dxc-technology/halstack-react/blob/master/apps/website/screens/patterns/login/LoginPatternPage.tsx" />
   </DxcFlex>

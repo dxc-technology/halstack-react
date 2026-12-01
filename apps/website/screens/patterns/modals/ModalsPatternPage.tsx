@@ -13,6 +13,7 @@ import modalDestructive from "./images/modal_destructive.png";
 import modalWarning from "./images/modal_warning.png";
 import Figure from "@/common/Figure";
 import Code from "@/common/Code";
+import PageHeading from "@/common/PageHeading";
 
 const sections = [
   {
@@ -736,6 +737,11 @@ const sections = [
 
 const ModalsPatternPage = () => (
   <DxcFlex direction="column" gap="4rem">
+    <PageHeading>
+      <DxcFlex direction="column" gap="var(--spacing-gap-xl)">
+        <DxcHeading level={1} text="Confirmation modals (Destructive & Warning Variants)" />
+      </DxcFlex>
+    </PageHeading>
     <QuickNavContainer sections={sections} startHeadingLevel={2} />
     <DocFooter githubLink="https://github.com/dxc-technology/halstack-react/blob/master/apps/website/screens/patterns/login/LoginPatternPage.tsx" />
   </DxcFlex>

@@ -1,9 +1,10 @@
-import { DxcFlex, DxcParagraph, DxcBulletedList, DxcTable } from "@dxc-technology/halstack-react";
+import { DxcFlex, DxcParagraph, DxcBulletedList, DxcTable, DxcHeading } from "@dxc-technology/halstack-react";
 import QuickNavContainer from "@/common/QuickNavContainer";
 import DocFooter from "@/common/DocFooter";
 import Image from "@/common/Image";
 import errorAnatomy from "./images/error_anatomy.png";
 import errorExample from "./images/error_example.png";
+import PageHeading from "@/common/PageHeading";
 
 const sections = [
   {
@@ -111,34 +112,33 @@ const sections = [
   {
     title: "Best practices",
     content: (
-      <DxcBulletedList>
-        <DxcBulletedList.Item>
-          <strong>Be clear and specific:</strong> Explain what happened using straightforward language.
-        </DxcBulletedList.Item>
-        <DxcBulletedList.Item>
-          <strong>Provide useful context:</strong> Include enough information to help users understand the issue without
-          overwhelming them.
-        </DxcBulletedList.Item>
-        <DxcBulletedList.Item>
-          <strong>Offer a recovery action:</strong> Provide a relevant primary action whenever possible.
-        </DxcBulletedList.Item>
-        <DxcBulletedList.Item>
-          <strong>Keep actions relevant:</strong> Button labels should describe the expected outcome, such as "Try
-          again", "Take me Home", or "Request access".
-        </DxcBulletedList.Item>
-        <DxcBulletedList.Item>
-          <strong>Use appropriate visuals:</strong> Choose an icon for simple or straightforward messages and an
-          illustration when additional visual context is helpful.
-        </DxcBulletedList.Item>
-        <DxcBulletedList.Item>
-          <strong>Maintain consistency:</strong> Keep the layout, spacing, alignment, and hierarchy consistent across
-          different error scenarios.
-        </DxcBulletedList.Item>
-        <DxcBulletedList.Item>
-          <strong>Avoid technical language:</strong> Do not expose internal system details or error codes unless they
-          are useful to the user.
-        </DxcBulletedList.Item>
-      </DxcBulletedList>
+      <>
+        <DxcHeading level={4} text="Be clear and specific" />
+        <DxcParagraph>Explain what happened using straightforward language.</DxcParagraph>
+        <DxcHeading level={4} text="Provide useful context" />
+        <DxcParagraph>
+          Include enough information to help users understand the issue without overwhelming them.
+        </DxcParagraph>
+        <DxcHeading level={4} text="Offer a recovery action" />
+        <DxcParagraph>Provide a relevant primary action whenever possible.</DxcParagraph>
+        <DxcHeading level={4} text="Keep actions relevant" />
+        <DxcParagraph>
+          Button labels should describe the expected outcome, such as "Try again", "Take me Home", or "Request access".
+        </DxcParagraph>
+        <DxcHeading level={4} text="Use appropriate visuals" />
+        <DxcParagraph>
+          Choose an icon for simple or straightforward messages and an illustration when additional visual context is
+          helpful.
+        </DxcParagraph>
+        <DxcHeading level={4} text="Maintain consistency" />
+        <DxcParagraph>
+          Keep the layout, spacing, alignment, and hierarchy consistent across different error scenarios.
+        </DxcParagraph>
+        <DxcHeading level={4} text="Avoid technical language" />
+        <DxcParagraph>
+          Do not expose internal system details or error codes unless they are useful to the user.
+        </DxcParagraph>
+      </>
     ),
   },
   {
@@ -396,29 +396,29 @@ const sections = [
           </>
         ),
       },
-      {
-        title: "Related components",
-        content: (
-          <DxcBulletedList>
-            <DxcBulletedList.Item>
-              <a href="https://developer.assure.dxc.com/halstack/17/components/container/">Container</a>
-            </DxcBulletedList.Item>
-            <DxcBulletedList.Item>
-              <a href="https://developer.assure.dxc.com/halstack/next/components/icon/">Icon</a>
-            </DxcBulletedList.Item>
-            <DxcBulletedList.Item>
-              <a href="https://developer.assure.dxc.com/halstack/17/components/heading/">Text</a>
-            </DxcBulletedList.Item>
-            <DxcBulletedList.Item>
-              <a href="https://developer.assure.dxc.com/halstack/17/components/button/">Button</a>
-            </DxcBulletedList.Item>
-            <DxcBulletedList.Item>
-              <a href="https://developer.assure.dxc.com/halstack/17/components/link/">Link</a>
-            </DxcBulletedList.Item>
-          </DxcBulletedList>
-        ),
-      },
     ],
+  },
+  {
+    title: "Related components",
+    content: (
+      <DxcBulletedList>
+        <DxcBulletedList.Item>
+          <a href="https://developer.assure.dxc.com/halstack/17/components/container/">Container</a>
+        </DxcBulletedList.Item>
+        <DxcBulletedList.Item>
+          <a href="https://developer.assure.dxc.com/halstack/next/components/icon/">Icon</a>
+        </DxcBulletedList.Item>
+        <DxcBulletedList.Item>
+          <a href="https://developer.assure.dxc.com/halstack/17/components/heading/">Text</a>
+        </DxcBulletedList.Item>
+        <DxcBulletedList.Item>
+          <a href="https://developer.assure.dxc.com/halstack/17/components/button/">Button</a>
+        </DxcBulletedList.Item>
+        <DxcBulletedList.Item>
+          <a href="https://developer.assure.dxc.com/halstack/17/components/link/">Link</a>
+        </DxcBulletedList.Item>
+      </DxcBulletedList>
+    ),
   },
   {
     title: "Example",
@@ -442,6 +442,11 @@ const sections = [
 
 const ErrorPatternPage = () => (
   <DxcFlex direction="column" gap="4rem">
+    <PageHeading>
+      <DxcFlex direction="column" gap="var(--spacing-gap-xl)">
+        <DxcHeading level={1} text="Error pages" />
+      </DxcFlex>
+    </PageHeading>
     <QuickNavContainer sections={sections} startHeadingLevel={2} />
     <DocFooter githubLink="https://github.com/dxc-technology/halstack-react/blob/master/apps/website/screens/patterns/error/ErrorPatternPage.tsx" />
   </DxcFlex>
