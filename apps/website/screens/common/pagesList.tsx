@@ -67,6 +67,12 @@ const v16Links: LinkDetails[] = [
 
 const migrationLinks: LinksSectionDetails[] = [{ label: "v16", links: v16Links, icon: "deployed_code_update" }];
 
+const patternsLinks: LinkDetails[] = [
+  { label: "Error", path: "/patterns/error", icon: "error" },
+  { label: "Login", path: "/patterns/login", icon: "login" },
+  { label: "Modals", path: "/patterns/modals", icon: "feedback" },
+];
+
 const componentsLinks = componentsList as (LinkDetails | LinksSectionDetails)[];
 
 export const LinksSections: LinksSectionDetails[] = [
@@ -75,6 +81,7 @@ export const LinksSections: LinksSectionDetails[] = [
   { label: "Foundations", links: foundationsLinks },
   { label: "Migration", links: migrationLinks },
   { label: "Utilities", links: utilitiesLinks },
+  { label: "Patterns", links: patternsLinks },
   { label: "Components", links: componentsLinks },
 ];
 
