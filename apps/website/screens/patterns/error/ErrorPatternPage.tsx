@@ -1,10 +1,12 @@
-import { DxcFlex, DxcParagraph, DxcBulletedList, DxcTable, DxcHeading } from "@dxc-technology/halstack-react";
+import { DxcFlex, DxcParagraph, DxcBulletedList, DxcTable, DxcHeading, DxcLink } from "@dxc-technology/halstack-react";
 import QuickNavContainer from "@/common/QuickNavContainer";
 import DocFooter from "@/common/DocFooter";
 import Image from "@/common/Image";
 import errorAnatomy from "./images/error_anatomy.png";
 import errorExample from "./images/error_example.png";
 import PageHeading from "@/common/PageHeading";
+import Figure from "@/common/Figure";
+import Link from "next/link";
 
 const sections = [
   {
@@ -12,8 +14,8 @@ const sections = [
     content: (
       <>
         <DxcParagraph>
-          The error message pattern provides a consistent way to communicate when users encounter an issue, cannot
-          access a resource, or when a requested action cannot be completed.
+          The error pages pattern provides a consistent way to communicate when users encounter an issue, cannot access
+          a resource, or when a requested action cannot be completed.
         </DxcParagraph>
         <DxcParagraph>
           It uses clear messaging, visual indicators, and appropriate actions to help users understand what happened and
@@ -42,12 +44,12 @@ const sections = [
             can use a simple icon or a more descriptive illustration.
           </DxcBulletedList.Item>
           <DxcBulletedList.Item>
-            <strong>Tile:</strong> Clearly communicates the issue or current state using a short and descriptive
+            <strong>Title:</strong> Clearly communicates the issue or current state using a short and descriptive
             heading.
           </DxcBulletedList.Item>
           <DxcBulletedList.Item>
-            <strong>Subtitle (Optional):</strong> Provides additional context about what happened, why the issue
-            occurred, or what the user can expect.
+            <strong>Subtitle</strong> <em>(Optional)</em>: Provides additional context about what happened, why the
+            issue occurred, or what the user can expect.
           </DxcBulletedList.Item>
           <DxcBulletedList.Item>
             <strong>Primary button:</strong> Offers the main action users can take to resolve the issue or continue
@@ -58,7 +60,7 @@ const sections = [
             message pattern. It maintains the overall layout, spacing, and alignment within the available page area.
           </DxcBulletedList.Item>
           <DxcBulletedList.Item>
-            <strong>Secondary button (Optional):</strong> Provides an alternative action when another option is
+            <strong>Secondary button</strong> <em>(Optional)</em>: Provides an alternative action when another option is
             available.
           </DxcBulletedList.Item>
         </DxcBulletedList>
@@ -113,28 +115,31 @@ const sections = [
     title: "Best practices",
     content: (
       <>
-        <DxcHeading level={4} text="Be clear and specific" />
-        <DxcParagraph>Explain what happened using straightforward language.</DxcParagraph>
-        <DxcHeading level={4} text="Provide useful context" />
+        <DxcHeading level={4} text="Providing clear error page messages" />
         <DxcParagraph>
-          Include enough information to help users understand the issue without overwhelming them.
+          Use clear and straightforward language to explain what happened. Provide enough context to help users
+          understand the issue without overwhelming them.
         </DxcParagraph>
-        <DxcHeading level={4} text="Offer a recovery action" />
-        <DxcParagraph>Provide a relevant primary action whenever possible.</DxcParagraph>
-        <DxcHeading level={4} text="Keep actions relevant" />
+        <DxcHeading level={4} text="Defining relevant actions" />
         <DxcParagraph>
-          Button labels should describe the expected outcome, such as "Try again", "Take me Home", or "Request access".
+          Provide a primary action that helps users recover from the error, such as retrying or requesting access. When
+          needed, include a secondary action to offer an alternative, such as reporting an issue or returning to the
+          home page.
         </DxcParagraph>
-        <DxcHeading level={4} text="Use appropriate visuals" />
+        <DxcHeading level={4} text="Supporting navigation" />
         <DxcParagraph>
-          Choose an icon for simple or straightforward messages and an illustration when additional visual context is
-          helpful.
+          When available, provide a back button link to help users return to the previous page or location, following
+          the application's navigation behavior.
         </DxcParagraph>
-        <DxcHeading level={4} text="Maintain consistency" />
+        <DxcHeading level={4} text="Using appropriate visuals" />
+        <DxcParagraph>
+          Choose an icon for simple error messages and an illustration when additional visual context is helpful.
+        </DxcParagraph>
+        <DxcHeading level={4} text="Maintaining consistency" />
         <DxcParagraph>
           Keep the layout, spacing, alignment, and hierarchy consistent across different error scenarios.
         </DxcParagraph>
-        <DxcHeading level={4} text="Avoid technical language" />
+        <DxcHeading level={4} text="Avoiding technical language" />
         <DxcParagraph>
           Do not expose internal system details or error codes unless they are useful to the user.
         </DxcParagraph>
@@ -176,44 +181,14 @@ const sections = [
                 buttons.
               </DxcBulletedList.Item>
             </DxcBulletedList>
-            <Image src={errorExample} alt="Error example" />
-            <DxcParagraph>
-              The content should remain visually balanced and easy to scan, regardless of whether an icon or
-              illustration is used.
-            </DxcParagraph>
+            <Figure
+              caption="The content should remain visually balanced and easy to scan, regardless of whether an icon or
+              illustration is used."
+            >
+              <Image src={errorExample} alt="Error example" />
+            </Figure>
           </>
         ),
-      },
-      {
-        title: "Behavior",
-        subSections: [
-          {
-            title: "Primary and secondary actions",
-            content: (
-              <DxcBulletedList>
-                <DxcBulletedList.Item>
-                  <strong>Primary button:</strong> Triggers the main action associated with the error, such as retrying
-                  and request access.
-                </DxcBulletedList.Item>
-                <DxcBulletedList.Item>
-                  <strong>Secondary button:</strong> When available, provides an alternative action to help users to
-                  report issue or return to home.
-                </DxcBulletedList.Item>
-              </DxcBulletedList>
-            ),
-          },
-          {
-            title: "Back navigation",
-            content: (
-              <DxcBulletedList>
-                <DxcBulletedList.Item>
-                  <strong>Button link:</strong> When selected, navigates users to the previous page or location,
-                  following the application's navigation behavior.
-                </DxcBulletedList.Item>
-              </DxcBulletedList>
-            ),
-          },
-        ],
       },
       {
         title: "Variants",
@@ -314,7 +289,7 @@ const sections = [
                 </tr>
                 <tr>
                   <td>Illustration</td>
-                  <td>Custom illustration</td>
+                  <td>Image</td>
                 </tr>
                 <tr>
                   <td>Title</td>
@@ -347,75 +322,43 @@ const sections = [
     ],
   },
   {
-    title: "Accessibility",
-    content: (
-      <DxcParagraph>
-        The error message pattern should ensure that users can understand the error message and navigate through the
-        available actions regardless of their abilities.
-      </DxcParagraph>
-    ),
-    subSections: [
-      {
-        title: "Focus",
-        content: (
-          <>
-            <DxcParagraph>
-              The focus behavior and visible focus indicators are already handled by the corresponding Halstack
-              components.
-            </DxcParagraph>
-            <DxcParagraph>
-              When an error page replaces existing content, consider moving focus to the error heading so users are
-              immediately informed of the change.
-            </DxcParagraph>
-          </>
-        ),
-      },
-      {
-        title: "Keyboard navigation",
-        content: (
-          <DxcParagraph>
-            Keyboard accessibility and standard keyboard interactions are supported by the corresponding Halstack
-            components.
-          </DxcParagraph>
-        ),
-      },
-      {
-        title: "Tab order",
-        content: (
-          <>
-            <DxcParagraph>The recommended tab order is:</DxcParagraph>
-            <DxcBulletedList type="number">
-              <DxcBulletedList.Item>Back button link (when available).</DxcBulletedList.Item>
-              <DxcBulletedList.Item>Primary button</DxcBulletedList.Item>
-              <DxcBulletedList.Item>Secondary button (when available).</DxcBulletedList.Item>
-            </DxcBulletedList>
-            <DxcParagraph>
-              Non-interactive elements, such as decorative icons and illustrations, should not be included in the tab
-              order.
-            </DxcParagraph>
-          </>
-        ),
-      },
-    ],
-  },
-  {
     title: "Related components",
     content: (
       <DxcBulletedList>
         <DxcBulletedList.Item>
-          <a href="https://developer.assure.dxc.com/halstack/17/components/container/">Container</a>
+          <Link href="/components/container" legacyBehavior passHref>
+            <DxcLink newWindow icon="description">
+              Container
+            </DxcLink>
+          </Link>
         </DxcBulletedList.Item>
         <DxcBulletedList.Item>
-          <a href="https://developer.assure.dxc.com/halstack/next/components/icon/">Icon</a>
+          <Link href="/components/icon" legacyBehavior passHref>
+            <DxcLink newWindow icon="description">
+              Icon
+            </DxcLink>
+          </Link>
         </DxcBulletedList.Item>
         <DxcBulletedList.Item>
-          <a href="https://developer.assure.dxc.com/halstack/17/components/heading/">Text</a>
+          <Link href="/components/heading" legacyBehavior passHref>
+            <DxcLink newWindow icon="description">
+              Text
+            </DxcLink>
+          </Link>
         </DxcBulletedList.Item>
         <DxcBulletedList.Item>
-          <a href="https://developer.assure.dxc.com/halstack/17/components/button/">Button</a>
+          <Link href="/components/button" legacyBehavior passHref>
+            <DxcLink newWindow icon="description">
+              Button
+            </DxcLink>
+          </Link>
         </DxcBulletedList.Item>
         <DxcBulletedList.Item>
-          <a href="https://developer.assure.dxc.com/halstack/17/components/link/">Link</a>
+          <Link href="/components/link" legacyBehavior passHref>
+            <DxcLink newWindow icon="description">
+              Link
+            </DxcLink>
+          </Link>
         </DxcBulletedList.Item>
       </DxcBulletedList>
     ),
@@ -433,7 +376,7 @@ const sections = [
           overflow: "hidden",
           zoom: 0.5,
         }}
-        title="Error pattern"
+        title="Error pages pattern"
         sandbox="allow-forms allow-modals allow-popups allow-presentation allow-same-origin allow-scripts"
       />
     ),

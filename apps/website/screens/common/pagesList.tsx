@@ -68,7 +68,7 @@ const v16Links: LinkDetails[] = [
 const migrationLinks: LinksSectionDetails[] = [{ label: "v16", links: v16Links, icon: "deployed_code_update" }];
 
 const patternsLinks: LinkDetails[] = [
-  { label: "Error", path: "/patterns/error", icon: "error" },
+  { label: "Error pages", path: "/patterns/error", icon: "error" },
   { label: "Login", path: "/patterns/login", icon: "login" },
   { label: "Modals", path: "/patterns/modals", icon: "feedback" },
 ];
