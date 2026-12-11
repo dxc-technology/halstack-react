@@ -5,6 +5,8 @@ import Image from "@/common/Image";
 import Link from "next/link";
 import loginAnatomy from "./images/login_anatomy.png";
 import loginPage from "./images/login_page.png";
+import loginState from "./images/login_state.png";
+import loginOverlay from "./images/login_overlay.png";
 import PageHeading from "@/common/PageHeading";
 
 const sections = [
@@ -30,19 +32,23 @@ const sections = [
         <Image src={loginAnatomy} alt="Login anatomy" />
         <DxcBulletedList type="number">
           <DxcBulletedList.Item>
-            <strong>Container:</strong> Groups and organizes the login elements within a defined area, keeping the form
-            visually structured and easy to understand.
-          </DxcBulletedList.Item>
-          <DxcBulletedList.Item>
             <strong>Brand/logo:</strong> Provides application identity and context, helping users recognize the
             application they are accessing.
           </DxcBulletedList.Item>
           <DxcBulletedList.Item>
-            <strong>Tile and subtitle:</strong> Introduces the login screen and provides context or instructions to
+            <strong>Title and subtitle:</strong> Introduces the login screen and provides context or instructions to
             guide users through the authentication process.
           </DxcBulletedList.Item>
           <DxcBulletedList.Item>
+            <strong>Remember me</strong> <em>(Optional)</em>: Allows users to stay signed in on the device for future
+            visits, depending on the application's management behavior.
+          </DxcBulletedList.Item>
+          <DxcBulletedList.Item>
             <strong>Primary action:</strong> Submits the login form and triggers the authentication process.
+          </DxcBulletedList.Item>
+          <DxcBulletedList.Item>
+            <strong>Container:</strong> Groups and organizes the login elements within a defined area, keeping the form
+            visually structured and easy to understand.
           </DxcBulletedList.Item>
           <DxcBulletedList.Item>
             <strong>Text field:</strong> Collects user credentials, such as an email address or username, and provides
@@ -53,12 +59,9 @@ const sections = [
             hide the entered value.
           </DxcBulletedList.Item>
           <DxcBulletedList.Item>
-            <strong>Forgot password:</strong> Provides a link to the password recovery process, allowing users to regain
-            access to their account.
-          </DxcBulletedList.Item>
-          <DxcBulletedList.Item>
-            <strong>Remember me (Optional):</strong> Allows users to stay signed in on the device for future visits,
-            depending on the application's management behavior.
+            <strong>Forgot password</strong> <em>(Optional)</em>: Provides access to the password recovery process,
+            allowing users to reset their password when needed. Include this element when password recovery is supported
+            by the product.
           </DxcBulletedList.Item>
         </DxcBulletedList>
       </>
@@ -124,17 +127,6 @@ const sections = [
         <DxcParagraph>
           Provide descriptive labels for the username or email and password fields. Avoid relying only on placeholders,
           since they disappear when users enter information.
-        </DxcParagraph>
-        <DxcHeading level={4} text="Provide password visibility controls" />
-        <DxcParagraph>
-          Allow users to show or hide their password while entering it. This helps reduce typing errors, particularly
-          when using complex passwords or smaller screens.
-        </DxcParagraph>
-        <DxcHeading level={4} text="Provide clear validation feedback" />
-        <DxcParagraph>
-          When required fields are missing or credentials cannot be validated, explain the issue clearly and indicate
-          what users need to do next. Avoid messages that only communicate that something went wrong without providing
-          useful guidance.
         </DxcParagraph>
         <DxcHeading level={4} text="Preserve user input when appropriate" />
         <DxcParagraph>
@@ -216,42 +208,36 @@ const sections = [
         ),
       },
       {
-        title: "Password visibility",
-        content: (
-          <>
-            <DxcParagraph>
-              Users can toggle password visibility using the visibility control within the password field.
-            </DxcParagraph>
-            <DxcBulletedList>
-              <DxcBulletedList.Item>When hidden, the password is displayed as bullet characters.</DxcBulletedList.Item>
-              <DxcBulletedList.Item>
-                When visible, the entered password is displayed as readable text.
-              </DxcBulletedList.Item>
-            </DxcBulletedList>
-          </>
-        ),
-      },
-      {
         title: "Submitting the form",
         content: (
           <>
+            <Image src={loginState} alt="Login states" />
             <DxcParagraph>
-              Selecting the <strong>login</strong> button submits the entered credentials for authentication.
+              Clicking the <strong>login</strong> button submits the entered credentials for authentication.
             </DxcParagraph>
             <DxcBulletedList>
               <DxcBulletedList.Item>
-                The form checks whether the required fields have been completed.
+                The <strong>login</strong> button is enabled by default when the page loads.
               </DxcBulletedList.Item>
               <DxcBulletedList.Item>
-                If required information is missing, the corresponding validation feedback is displayed.
+                Once users start entering their credentials, the button becomes disabled until both the email and
+                password fields are filled in.
               </DxcBulletedList.Item>
               <DxcBulletedList.Item>
-                A loading state is displayed while the request is being processed.
+                The button becomes enabled again when both fields contain values.
               </DxcBulletedList.Item>
               <DxcBulletedList.Item>
-                Users should not be able to submit the same request repeatedly while authentication is in progress.
+                Display validation feedback when required information is missing or input values are invalid.
+              </DxcBulletedList.Item>
+              <DxcBulletedList.Item>
+                A full-page loading overlay with a spinner is displayed while the authentication request is being
+                processed.
+              </DxcBulletedList.Item>
+              <DxcBulletedList.Item>
+                Prevent users from submitting the same request repeatedly while authentication is in progress.
               </DxcBulletedList.Item>
             </DxcBulletedList>
+            <Image src={loginOverlay} alt="Login loading" />
           </>
         ),
       },
@@ -423,44 +409,11 @@ const sections = [
         content: (
           <DxcBulletedList type="number">
             <DxcBulletedList.Item>
-              Halstack input components provide built-in focus indicators for interactive fields. No additional focus
-              handling is required when using these components.
-            </DxcBulletedList.Item>
-            <DxcBulletedList.Item>
-              Use the default tab order and avoid the <code>tabIndex</code> property unless there is a specific
-              accessibility requirement.
-            </DxcBulletedList.Item>
-            <DxcBulletedList.Item>
-              Pass validation errors to the corresponding input component so users can identify and correct invalid
-              values.
-            </DxcBulletedList.Item>
-            <DxcBulletedList.Item>
               When users select <strong>forgot password</strong>, move focus appropriately to the recovery form.
             </DxcBulletedList.Item>
             <DxcBulletedList.Item>
-              After password recovery, ensure the login screen provides a logical starting point for the next action.
-            </DxcBulletedList.Item>
-          </DxcBulletedList>
-        ),
-      },
-      {
-        title: "Keyboard navigation",
-        content: (
-          <DxcBulletedList>
-            <DxcBulletedList.Item>
-              <strong>Tab:</strong> Moves focus through the interactive elements in the form.
-            </DxcBulletedList.Item>
-            <DxcBulletedList.Item>
-              <strong>Shift + Tab:</strong> Moves focus to the previous interactive element.
-            </DxcBulletedList.Item>
-            <DxcBulletedList.Item>
-              <strong>Enter:</strong> Submits the form when the primary action is focused.
-            </DxcBulletedList.Item>
-            <DxcBulletedList.Item>
-              <strong>Space:</strong> Toggles the <strong>remember me</strong> checkbox when focused.
-            </DxcBulletedList.Item>
-            <DxcBulletedList.Item>
-              Password visibility can be toggled using its keyboard-accessible control.
+              After completing password recovery, ensure that focus returns to a logical starting point on the Login
+              screen.
             </DxcBulletedList.Item>
           </DxcBulletedList>
         ),
@@ -532,17 +485,6 @@ const sections = [
             <Link href="/components/spinner" passHref legacyBehavior>
               <DxcLink>Spinner</DxcLink>
             </Link>
-          </DxcBulletedList.Item>
-        </DxcBulletedList>
-
-        <DxcParagraph>Patterns:</DxcParagraph>
-        <DxcBulletedList>
-          <DxcBulletedList.Item>
-            <strong>Forgot password:</strong> Supports users who need to recover access to their accounts.
-          </DxcBulletedList.Item>
-          <DxcBulletedList.Item>
-            <strong>Form validation:</strong> Provides guidance and feedback when users submit incomplete or invalid
-            information.
           </DxcBulletedList.Item>
         </DxcBulletedList>
       </>
