@@ -327,37 +327,37 @@ const sections = [
       <DxcBulletedList>
         <DxcBulletedList.Item>
           <Link href="/components/container" legacyBehavior passHref>
-            <DxcLink newWindow icon="description">
-              Container
-            </DxcLink>
+            <DxcLink newWindow>Container</DxcLink>
+          </Link>
+        </DxcBulletedList.Item>
+        <DxcBulletedList.Item>
+          <Link href="/components/avatar" legacyBehavior passHref>
+            <DxcLink newWindow>Avatar</DxcLink>
+          </Link>
+        </DxcBulletedList.Item>
+        <DxcBulletedList.Item>
+          <Link href="/components/image" legacyBehavior passHref>
+            <DxcLink newWindow>Image</DxcLink>
           </Link>
         </DxcBulletedList.Item>
         <DxcBulletedList.Item>
           <Link href="/components/icon" legacyBehavior passHref>
-            <DxcLink newWindow icon="description">
-              Icon
-            </DxcLink>
+            <DxcLink newWindow>Icon</DxcLink>
           </Link>
         </DxcBulletedList.Item>
         <DxcBulletedList.Item>
           <Link href="/components/heading" legacyBehavior passHref>
-            <DxcLink newWindow icon="description">
-              Text
-            </DxcLink>
+            <DxcLink newWindow>Heading</DxcLink>
           </Link>
         </DxcBulletedList.Item>
         <DxcBulletedList.Item>
           <Link href="/components/button" legacyBehavior passHref>
-            <DxcLink newWindow icon="description">
-              Button
-            </DxcLink>
+            <DxcLink newWindow>Button</DxcLink>
           </Link>
         </DxcBulletedList.Item>
         <DxcBulletedList.Item>
-          <Link href="/components/link" legacyBehavior passHref>
-            <DxcLink newWindow icon="description">
-              Link
-            </DxcLink>
+          <Link href="/components/button-link" legacyBehavior passHref>
+            <DxcLink newWindow>Button link</DxcLink>
           </Link>
         </DxcBulletedList.Item>
       </DxcBulletedList>

@@ -652,10 +652,9 @@ const sections = [
     ],
   },
   {
-    title: "Related components and patterns",
+    title: "Related components",
     content: (
       <>
-        <DxcParagraph>Components:</DxcParagraph>
         <DxcBulletedList>
           <DxcBulletedList.Item>
             <Link href="/components/alert" passHref legacyBehavior>
