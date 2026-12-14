@@ -28,12 +28,12 @@ const sections = [
         </DxcParagraph>
         <DxcParagraph>
           The pattern has two variants, and the difference between them is not tone but consequence. The{" "}
-          <strong>destructive</strong>
-          variant confirms actions that permanently take away something that already exists, such as deleting a record
-          or revoking someone’s access. The <strong>warning</strong> variant confirms actions that abandon something
-          that was never saved, or that can be redone, such as discarding changes or leaving a form halfway. Using the
-          destructive variant for a discard teaches users that red does not really mean permanent; using the warning
-          variant for a delete hides a point of no return behind a yellow that asks them only to pause.
+          <strong>destructive</strong> variant confirms actions that permanently take away something that already
+          exists, such as deleting a record or revoking someone’s access. The <strong>warning</strong> variant confirms
+          actions that abandon something that was never saved, or that can be redone, such as discarding changes or
+          leaving a form halfway. Using the destructive variant for a discard teaches users that red does not really
+          mean permanent; using the warning variant for a delete hides a point of no return behind a yellow that asks
+          them only to pause.
         </DxcParagraph>
         <DxcParagraph>
           Most of the value of the pattern is in its words. A user reading a confirmation modal is in a hurry and
@@ -48,7 +48,9 @@ const sections = [
     title: "Anatomy",
     content: (
       <>
-        <Image src={modalsAnatomy} alt="Modals anatomy" />
+        <Figure caption="Anatomy of a confirmation modal.">
+          <Image src={modalsAnatomy} alt="Modals anatomy" />
+        </Figure>
         <DxcBulletedList type="number">
           <DxcBulletedList.Item>
             <strong>Title:</strong> A short, bolded text that provides a concise summary of the alert's content, making
@@ -439,7 +441,7 @@ const sections = [
             </DxcParagraph>
             <DxcBulletedList>
               <DxcBulletedList.Item>
-                <strong>Width</strong>is set by the description, not the screen. The modal stays narrow enough that the
+                <strong>Width</strong> is set by the description, not the screen. The modal stays narrow enough that the
                 title and the primary action can be read together without moving the eye across the page.
               </DxcBulletedList.Item>
             </DxcBulletedList>
@@ -576,7 +578,8 @@ const sections = [
         content: (
           <DxcBulletedList type="number">
             <DxcBulletedList.Item>
-              Opening the modal moves focus to the secondary action, so an accidental Enter does not confirm the action.
+              Opening the modal moves focus to the first interactive element, excluding the close (X) button, so an
+              accidental Enter does not confirm the action.
             </DxcBulletedList.Item>
             <DxcBulletedList.Item>
               Focus is trapped inside the modal while it is open. The content beneath is inert.
@@ -585,25 +588,6 @@ const sections = [
               Closing the modal, by any route, returns focus to the control that opened it. If that control no longer
               exists because its object was deleted, focus moves to the nearest logical element, such as the next item
               in the list or the list heading.
-            </DxcBulletedList.Item>
-          </DxcBulletedList>
-        ),
-      },
-      {
-        title: "Keyboard navigation",
-        content: (
-          <DxcBulletedList>
-            <DxcBulletedList.Item>
-              <Code>Tab</Code>: moves forward through the modal’s focusable elements, cycling within the modal
-            </DxcBulletedList.Item>
-            <DxcBulletedList.Item>
-              <Code>Shift</Code> + <Code>Tab</Code>: moves backward through the modal’s focusable elements
-            </DxcBulletedList.Item>
-            <DxcBulletedList.Item>
-              <Code>Enter</Code> or <Code>Space</Code>: activates the focused action
-            </DxcBulletedList.Item>
-            <DxcBulletedList.Item>
-              <Code>Esc</Code>: closes the modal without performing the action, and returns focus to the trigger
             </DxcBulletedList.Item>
           </DxcBulletedList>
         ),
@@ -641,8 +625,26 @@ const sections = [
               “Close”.
             </DxcParagraph>
             <DxcParagraph>
-              See WAI-ARIA Authoring Practices, Alert and Message Dialogs Pattern, and WCAG 2.2 success criteria 1.4.1
-              Use of color, 2.4.3 Focus order and 3.3.4 Error prevention.
+              See WAI-ARIA Authoring Practices,{" "}
+              <DxcLink href="https://www.w3.org/WAI/ARIA/apg/patterns/alertdialog/" newWindow>
+                Alert and Message Dialogs Pattern
+              </DxcLink>
+              , and{" "}
+              <DxcLink href="https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html" newWindow>
+                WCAG 2.2 success criteria 1.4.1 Use of color
+              </DxcLink>
+              ,{" "}
+              <DxcLink href="https://www.w3.org/WAI/WCAG22/Understanding/focus-order.html" newWindow>
+                2.4.3 Focus order
+              </DxcLink>{" "}
+              and{" "}
+              <DxcLink
+                href="https://www.w3.org/WAI/WCAG22/Understanding/error-prevention-legal-financial-data"
+                newWindow
+              >
+                3.3.4 Error prevention
+              </DxcLink>
+              .
             </DxcParagraph>
           </>
         ),
@@ -656,28 +658,8 @@ const sections = [
         <DxcParagraph>Components:</DxcParagraph>
         <DxcBulletedList>
           <DxcBulletedList.Item>
-            <Link href="/components/container" passHref legacyBehavior>
-              <DxcLink>Container</DxcLink>
-            </Link>
-          </DxcBulletedList.Item>
-          <DxcBulletedList.Item>
-            <Link href="/components/heading" passHref legacyBehavior>
-              <DxcLink>Heading</DxcLink>
-            </Link>
-          </DxcBulletedList.Item>
-          <DxcBulletedList.Item>
-            <Link href="/components/paragraph" passHref legacyBehavior>
-              <DxcLink>Paragraph</DxcLink>
-            </Link>
-          </DxcBulletedList.Item>
-          <DxcBulletedList.Item>
-            <Link href="/components/text-input" passHref legacyBehavior>
-              <DxcLink>Text input</DxcLink>
-            </Link>
-          </DxcBulletedList.Item>
-          <DxcBulletedList.Item>
-            <Link href="/components/password-input" passHref legacyBehavior>
-              <DxcLink>Password input</DxcLink>
+            <Link href="/components/alert" passHref legacyBehavior>
+              <DxcLink>Alert</DxcLink>
             </Link>
           </DxcBulletedList.Item>
           <DxcBulletedList.Item>
@@ -686,30 +668,24 @@ const sections = [
             </Link>
           </DxcBulletedList.Item>
           <DxcBulletedList.Item>
-            <Link href="/components/checkbox" passHref legacyBehavior>
-              <DxcLink>Checkbox</DxcLink>
+            <Link href="/components/dialog" passHref legacyBehavior>
+              <DxcLink>Dialog</DxcLink>
             </Link>
           </DxcBulletedList.Item>
           <DxcBulletedList.Item>
-            <Link href="/components/link" passHref legacyBehavior>
-              <DxcLink>Link</DxcLink>
+            <Link href="/components/toast" passHref legacyBehavior>
+              <DxcLink>Toast</DxcLink>
+            </Link>
+          </DxcBulletedList.Item>
+          <DxcBulletedList.Item>
+            <Link href="/components/text-input" passHref legacyBehavior>
+              <DxcLink>Text input</DxcLink>
             </Link>
           </DxcBulletedList.Item>
           <DxcBulletedList.Item>
             <Link href="/components/spinner" passHref legacyBehavior>
               <DxcLink>Spinner</DxcLink>
             </Link>
-          </DxcBulletedList.Item>
-        </DxcBulletedList>
-
-        <DxcParagraph>Patterns:</DxcParagraph>
-        <DxcBulletedList>
-          <DxcBulletedList.Item>
-            <strong>Forgot password:</strong> Supports users who need to recover access to their accounts.
-          </DxcBulletedList.Item>
-          <DxcBulletedList.Item>
-            <strong>Form validation:</strong> Provides guidance and feedback when users submit incomplete or invalid
-            information.
           </DxcBulletedList.Item>
         </DxcBulletedList>
       </>
@@ -719,7 +695,7 @@ const sections = [
     title: "Example",
     content: (
       <iframe
-        src="https://codesandbox.io/p/sandbox/4kfjc6?view=split&hidenavigation=1&editorsize=0&fontsize=12" //codesandbox.io/p/sandbox/4kfjc6 //codesandbox.io/p/sandbox/4kfjc6
+        src="https://codesandbox.io/embed/4kfjc6?view=split&hidenavigation=1&editorsize=0&fontsize=12" //codesandbox.io/p/sandbox/4kfjc6 //codesandbox.io/p/sandbox/4kfjc6
         style={{
           width: "100%",
           aspectRatio: "16/9",

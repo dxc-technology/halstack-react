@@ -7,6 +7,7 @@ import loginAnatomy from "./images/login_anatomy.png";
 import loginPage from "./images/login_page.png";
 import loginState from "./images/login_state.png";
 import loginOverlay from "./images/login_overlay.png";
+import loginInvalid from "./images/login_invalid.png";
 import PageHeading from "@/common/PageHeading";
 
 const sections = [
@@ -242,17 +243,22 @@ const sections = [
         ),
       },
       {
-        title: "Handling unsuccessful authentication",
+        title: "Handling authentication authentication",
         content: (
           <>
+            <Image src={loginInvalid} alt="Invalid Login" />
             <DxcParagraph>
-              When the submitted credentials cannot be authenticated, the corresponding input fields display error
-              feedback to inform users that the entered information is incorrect.
+              When users submit their credentials and authentication fails, display an invalid credentials error.
             </DxcParagraph>
-            <DxcParagraph>
-              The feedback should clearly explain the issue and help users correct their credentials without restarting
-              the entire login process.
-            </DxcParagraph>
+            <DxcBulletedList>
+              <DxcBulletedList.Item>
+                Display a message such as "Incorrect email address or password"
+              </DxcBulletedList.Item>
+              <DxcBulletedList.Item>
+                Position the error separately from the email and password fields.
+              </DxcBulletedList.Item>
+              <DxcBulletedList.Item>Retain the previously entered email address or username.</DxcBulletedList.Item>
+            </DxcBulletedList>
           </>
         ),
       },
