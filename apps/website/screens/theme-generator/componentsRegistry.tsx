@@ -1,10 +1,12 @@
 import {
   AccordionPreview,
   AlertPreview,
+  AmountInputPreview,
   AvatarPreview,
   BadgePreview,
   BreadcrumbsPreview,
   ButtonPreview,
+  ButtonLinkPreview,
   CardPreview,
   CheckboxPreview,
   ChipPreview,
@@ -42,6 +44,7 @@ import { ApplicationPreview, DashboardPreview, FormPreview } from "./previews/ex
 
 export const componentsRegistry = {
   "/components/accordion": AccordionPreview,
+  "/components/amount-input": AmountInputPreview,
   "/components/avatar": AvatarPreview,
   "/components/divider": DividerPreview,
   "/components/wizard": WizardPreview,
@@ -55,6 +58,7 @@ export const componentsRegistry = {
   "/components/toast": ToastPreview,
   "/components/tooltip": TooltipPreview,
   "/components/button": ButtonPreview,
+  "/components/button-link": ButtonLinkPreview,
   "/components/checkbox": CheckboxPreview,
   "/components/date-input": DateInputPreview,
   "/components/file-input": FileInputPreview,

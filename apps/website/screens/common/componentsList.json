@@ -18,7 +18,7 @@
       {
         "label": "Card",
         "path": "/components/card",
-        "status": "experimental",
+        "status": "new",
         "icon": "credit_card"
       },
       {
@@ -32,6 +32,12 @@
         "path": "/components/divider",
         "status": "stable",
         "icon": "border_left"
+      },
+      {
+        "label": "Icon",
+        "path": "/components/icon",
+        "status": "experimental",
+        "icon": "interests"
       },
       {
         "label": "Image",
@@ -118,6 +124,12 @@
     "icon": "assignment",
     "links": [
       {
+        "label": "Amount input",
+        "path": "/components/amount-input",
+        "status": "experimental",
+        "icon": "universal_currency_alt"
+      },
+      {
         "label": "Button",
         "path": "/components/button",
         "status": "stable",
@@ -144,7 +156,7 @@
       {
         "label": "Message input",
         "path": "/components/message-input",
-        "status": "experimental",
+        "status": "new",
         "icon": "chat_bubble"
       },
       {
@@ -198,7 +210,7 @@
       {
         "label": "Time input",
         "path": "/components/time-input",
-        "status": "experimental",
+        "status": "new",
         "icon": "schedule"
       },
       {
@@ -276,7 +288,7 @@
       {
         "label": "Popover",
         "path": "/components/popover",
-        "status": "experimental",
+        "status": "new",
         "icon": "chat_bubble"
       }
     ]
@@ -290,6 +302,12 @@
         "path": "/components/breadcrumbs",
         "status": "stable",
         "icon": "arrow_back"
+      },
+      {
+        "label": "Button link",
+        "path": "/components/button-link",
+        "status": "experimental",
+        "icon": "outbound"
       },
       {
         "label": "Contextual menu",
@@ -342,7 +360,7 @@
       {
         "label": "Chip",
         "path": "/components/chip",
-        "status": "experimental",
+        "status": "new",
         "icon": "toggle_off"
       },
       {
