@@ -55,7 +55,7 @@ const Textarea = styled.textarea<{
   font-family: var(--typography-font-family);
   font-size: var(--typography-label-m);
   font-weight: var(--typography-label-regular);
-  line-height: 1.334;
+  line-height: 19.2px;
   ${scrollbarStyles}
   ::placeholder {
     color: ${({ disabled }) => (disabled ? "var(--color-fg-neutral-medium)" : "var(--color-fg-neutral-strong)")};

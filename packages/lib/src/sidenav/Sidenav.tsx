@@ -71,10 +71,10 @@ const SidenavTitle = styled.div`
   display: flex;
   align-items: center;
   font-family: var(--typography-font-family);
-  font-size: var(--typography-ttle-m);
+  font-size: var(--typography-title-m);
   color: var(--color-fg-neutral-dark);
   font-weight: var(--typography-title-bold);
-  line-height: 1.334;
+  line-height: 21.6px;
 `;
 
 const LogoContainer = styled.div<{
