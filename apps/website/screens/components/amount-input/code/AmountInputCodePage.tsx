@@ -53,7 +53,9 @@ const sections = [
               <TableCode>'left' | 'right'</TableCode>
             </td>
             <td>Sets the alignment inside the input.</td>
-            <td>-</td>
+            <td>
+              <TableCode>'left'</TableCode>
+            </td>
           </tr>
           <tr>
             <td>ariaLabel</td>
@@ -72,7 +74,9 @@ const sections = [
               <TableCode>boolean</TableCode>
             </td>
             <td>If true, the input will have an action to clear the entered value.</td>
-            <td>-</td>
+            <td>
+              <TableCode>false</TableCode>
+            </td>
           </tr>
           <tr>
             <td>config</td>
@@ -108,7 +112,9 @@ const sections = [
               <TableCode>boolean</TableCode>
             </td>
             <td>If true, the component will be disabled.</td>
-            <td>-</td>
+            <td>
+              <TableCode>false</TableCode>
+            </td>
           </tr>
           <tr>
             <td>error</td>
@@ -219,7 +225,9 @@ const sections = [
               considered required and an error will be passed as a parameter to the <Code>onBlur</Code> and{" "}
               <Code>onChange</Code> functions when it has not been filled.
             </td>
-            <td>-</td>
+            <td>
+              <TableCode>false</TableCode>
+            </td>
           </tr>
           <tr>
             <td>placeholder</td>
@@ -238,7 +246,9 @@ const sections = [
               If true, the component will not be mutable, meaning the user can not edit the control. In addition, the
               clear action will not be displayed even if the flag is set to true.
             </td>
-            <td>-</td>
+            <td>
+              <TableCode>false</TableCode>
+            </td>
           </tr>
           <tr>
             <td>ref</td>
@@ -254,7 +264,9 @@ const sections = [
               <TableCode>'small' | 'medium' | 'large' | 'fillParent'</TableCode>
             </td>
             <td>Size of the component.</td>
-            <td>-</td>
+            <td>
+              <TableCode>'medium'</TableCode>
+            </td>
           </tr>
           <tr>
             <td>tabIndex</td>
@@ -264,7 +276,9 @@ const sections = [
             <td>
               Value of the <Code>tabindex</Code> attribute.
             </td>
-            <td>-</td>
+            <td>
+              <TableCode>0</TableCode>
+            </td>
           </tr>
           <tr>
             <td>value</td>
