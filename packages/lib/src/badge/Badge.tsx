@@ -133,7 +133,7 @@ const Label = styled.span<{ size: BadgeProps["size"] }>`
   font-style: normal;
   font-weight: var(--typography-label-semibold);
   white-space: nowrap;
-  line-height: normal;
+  line-height: 1.334;
 `;
 
 const DxcBadge = ({

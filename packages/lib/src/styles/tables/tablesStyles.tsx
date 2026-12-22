@@ -32,7 +32,7 @@ export const Table = styled.table<{ mode: TablePropsType["mode"] }>`
     font-size: var(--typography-label-m);
     font-style: normal;
     font-weight: var(--typography-label-regular);
-    line-height: normal;
+    line-height: 19.2px;
     padding: var(--spacing-padding-s) var(--spacing-padding-m);
     text-align: start;
   }
@@ -43,7 +43,7 @@ export const Table = styled.table<{ mode: TablePropsType["mode"] }>`
     font-size: var(--typography-label-m);
     font-style: normal;
     font-weight: var(--typography-label-regular);
-    line-height: normal;
+    line-height: 19.2px;
     padding: var(--spacing-padding-s) var(--spacing-padding-m);
     text-align: start;
   }

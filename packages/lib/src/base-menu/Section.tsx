@@ -19,6 +19,7 @@ const Title = styled.h2`
   font-size: var(--typography-label-l);
   font-weight: var(--typography-label-semibold);
   padding: var(--spacing-padding-xxs);
+  line-height: 21.6px;
 `;
 
 export default function Section({ index, length, section }: BaseSectionProps) {

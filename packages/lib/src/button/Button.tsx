@@ -51,6 +51,7 @@ const LabelContainer = styled.span`
   overflow: hidden;
   text-transform: none;
   white-space: nowrap;
+  line-height: 1.334;
 `;
 
 const IconContainer = styled.div<{
