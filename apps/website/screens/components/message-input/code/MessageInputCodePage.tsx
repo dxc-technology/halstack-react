@@ -142,14 +142,6 @@ const sections = [
             <td>-</td>
           </tr>
           <tr>
-            <td>selectOptions</td>
-            <td>
-              <ExtendedTableCode>{selectOptionsTypeString}</ExtendedTableCode>
-            </td>
-            <td>Options to be shown on the dropdown under the input.</td>
-            <td>-</td>
-          </tr>
-          <tr>
             <td>onBlur</td>
             <td>
               <TableCode>{"(val: { value: string; error?: string }) => void"}</TableCode>
@@ -191,6 +183,14 @@ const sections = [
               <TableCode>string</TableCode>
             </td>
             <td>Text to be put as placeholder of the input.</td>
+            <td>-</td>
+          </tr>
+          <tr>
+            <td>selectOptions</td>
+            <td>
+              <ExtendedTableCode>{selectOptionsTypeString}</ExtendedTableCode>
+            </td>
+            <td>Options to be shown on the dropdown under the input.</td>
             <td>-</td>
           </tr>
           <tr>
