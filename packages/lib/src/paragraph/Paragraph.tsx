@@ -7,6 +7,7 @@ const Paragraph = styled.p`
   font-size: var(--typography-body-m);
   font-weight: var(--typography-body-regular);
   letter-spacing: var(--spacing-gap-none);
+  line-height: var(--height-s);
   text-align: left;
   color: var(--color-fg-neutral-dark);
   text-decoration: none;

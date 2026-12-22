@@ -85,6 +85,7 @@ const TooltipContainer = styled.div`
   font-size: var(--typography-label-s);
   font-weight: var(--typography-label-regular);
   overflow-wrap: break-word;
+  line-height: 1.334;
 `;
 
 const triangleIcon = (

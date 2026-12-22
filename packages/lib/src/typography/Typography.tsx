@@ -13,6 +13,7 @@ const Typography = styled.span<TypographyProps>`
   font-weight: ${({ fontWeight }) => fontWeight};
   letter-spacing: ${({ letterSpacing }) => letterSpacing};
   text-align: ${({ textAlign }) => textAlign};
+  line-height: ${({ lineHeight }) => lineHeight};
   text-decoration: ${({ textDecoration }) => textDecoration};
   text-overflow: ${({ textOverflow }) => textOverflow};
   white-space: ${({ whiteSpace, textOverflow }) =>

@@ -74,6 +74,7 @@ const SidenavTitle = styled.div`
   font-size: var(--typography-ttle-m);
   color: var(--color-fg-neutral-dark);
   font-weight: var(--typography-title-bold);
+  line-height: 1.334;
 `;
 
 const LogoContainer = styled.div<{

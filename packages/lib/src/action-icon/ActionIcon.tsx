@@ -86,6 +86,7 @@ export const IconContainer = styled.div<{ size: ActionIconProps["size"] }>`
   display: flex;
   justify-content: center;
   align-items: center;
+  line-height: 1;
   font-size: ${({ size }) => getIconSize(size)};
   height: ${({ size }) => getIconSize(size)};
   width: ${({ size }) => getIconSize(size)};
