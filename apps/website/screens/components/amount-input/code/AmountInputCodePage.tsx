@@ -66,7 +66,9 @@ const sections = [
               Specifies a string to be used as the name for the textInput element when no <Code>label</Code> is
               provided.
             </td>
-            <td>-</td>
+            <td>
+              <TableCode>"Amount input"</TableCode>
+            </td>
           </tr>
           <tr>
             <td>clearable</td>
@@ -178,7 +180,7 @@ const sections = [
               <TableCode>number</TableCode>
             </td>
             <td>
-              Specifies the number of decimal places allowed in the input. By default it is set to 3 or the permitted
+              Specifies the number of decimal places allowed in the input. If undefined, it is set to 3 or the permitted
               amount by the currency.
             </td>
             <td>-</td>
