@@ -79,6 +79,18 @@ const sections = [
         </thead>
         <tbody>
           <tr>
+            <td>childrenTrigger</td>
+            <td>
+              <ExtendedTableCode>{childrenTriggerTypeString}</ExtendedTableCode>
+            </td>
+            <td>
+              Function called whenever a cell with children (<Code>HierarchyGridRow</Code>) is expanded or collapsed
+              (based on the value of <Code>open</Code>). Returns (or resolves to) the array of child rows nested under
+              this row to display when expanded.
+            </td>
+            <td>-</td>
+          </tr>
+          <tr>
             <td>
               <StatusBadge status="required" />
               columns
@@ -167,18 +179,6 @@ const sections = [
               <TableCode>number[]</TableCode>
             </td>
             <td>An array of numbers representing the items per page options.</td>
-            <td>-</td>
-          </tr>
-          <tr>
-            <td>childrenTrigger</td>
-            <td>
-              <ExtendedTableCode>{childrenTriggerTypeString}</ExtendedTableCode>
-            </td>
-            <td>
-              Function called whenever a cell with children (<Code>HierarchyGridRow</Code>) is expanded or collapsed
-              (based on the value of <Code>open</Code>). Returns (or resolves to) the array of child rows nested under
-              this row to display when expanded.
-            </td>
             <td>-</td>
           </tr>
           <tr>

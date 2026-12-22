@@ -66,7 +66,7 @@ const sections = [
             <td>
               <TableCode>boolean</TableCode>
             </td>
-            <td>Initial state of the checkbox, only when it is uncontrolled.</td>
+            <td>Initial state of the card when selectable, only when it is uncontrolled.</td>
             <td>-</td>
           </tr>
           <tr>
