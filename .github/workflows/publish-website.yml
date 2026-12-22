@@ -1,6 +1,11 @@
 name: Publish Website
 
-on: push
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - "apps/website/**"
 
 jobs:
   build:
@@ -21,7 +26,7 @@ jobs:
 
       - name: Build library and website
         env:
-          NEXT_PUBLIC_SITE_VERSION: 18.0.0
+          NEXT_PUBLIC_SITE_VERSION: next
         run: npm run build
 
       - name: Deploy via SFTP
@@ -39,5 +44,5 @@ jobs:
           ssh-keyscan -H -p 22 $SFTP_HOST >> ~/.ssh/known_hosts
 
           sftp -i ~/.ssh/ssh_file.pem -b - $SFTP_USER@$SFTP_HOST <<EOF
-          put -r ./apps/website/out/* halstack/18/
+          put -r ./apps/website/out/* halstack/next/
           EOF
