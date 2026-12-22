@@ -12,7 +12,7 @@ const code = `() => {
 
   return (
     <DxcInset space="var(--spacing-padding-xl)">
-      <DxcCard image={resultset} direction="horizontal">
+      <DxcCard image={resultset}>
         <DxcContainer maxWidth="300px">
           <DxcFlex direction="column" gap="var(--spacing-s)">
             <DxcHeading text="Resultset Table" level={4} />
