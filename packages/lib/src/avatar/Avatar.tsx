@@ -178,7 +178,7 @@ const DxcAvatar = ({
     <LabelWrapper condition={!!(primaryText || secondaryText)} primaryText={primaryText} secondaryText={secondaryText}>
       <DxcActionIcon
         ref={ref}
-        ariaLabel={label}
+        ariaLabel={label && (!imageSrc || error) ? `${initials} ${label}` : label}
         content={content({
           hasAction,
           onClick,

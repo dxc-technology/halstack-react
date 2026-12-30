@@ -105,7 +105,6 @@ const DxcResultsetTable = ({
             aria-sort={column.isSortable ? (isSortedColumn ? sortOrder : "none") : undefined}
           >
             <SortingHeader
-              aria-label={column.isSortable ? "Sort column" : undefined}
               isSortable={column.isSortable}
               mode={mode}
               onClick={() => column.isSortable && changeSorting(index)}
