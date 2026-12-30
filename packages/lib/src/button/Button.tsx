@@ -85,7 +85,7 @@ const DxcButton = ({
     <Tooltip label={title}>
       <Button
         aria-disabled={disabled}
-        aria-label={title}
+        aria-label={label || title}
         disabled={disabled}
         iconOnly={!!icon && !label}
         iconPosition={iconPosition}

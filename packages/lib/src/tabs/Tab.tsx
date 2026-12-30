@@ -163,7 +163,7 @@ const DxcTab = ({
         role="tab"
         tabIndex={activeTabId === label && !disabled ? tabIndex : -1}
         type="button"
-        aria-label={label ?? tabId ?? "tab"}
+        aria-label={label ? undefined : (tabId ?? "tab")}
       >
         <LabelIconContainer iconPosition={iconPosition}>
           {icon && <IconContainer>{typeof icon === "string" ? <DxcIcon icon={icon} /> : icon}</IconContainer>}

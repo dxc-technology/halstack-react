@@ -6,7 +6,7 @@ import { sanitizeAmount, formatString, getErrorMessage } from "./utils";
 
 const AmountInput = ({
   alignment,
-  ariaLabel,
+  ariaLabel = "Amount input",
   clearable,
   config,
   defaultValue,
